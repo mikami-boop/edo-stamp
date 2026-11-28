@@ -1,0 +1,6 @@
+{
+  "name": "下町めぐり — 東京下町九景スタンプラリー",
+  "description": "東京の下町九景を巡り、ご当地クイズ認証とGPS連動チェックインでデジタル御朱印を集めるスタンプラリーアプリ。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

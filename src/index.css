@@ -1,0 +1,202 @@
+@import "tailwindcss";
+
+@theme {
+  --color-outline: #76777f;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-dim: #dcdad4;
+  --color-tertiary-fixed: #f8d8ff;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-fixed-dim: #ddbbe5;
+  --color-secondary-fixed-dim: #ffb4a7;
+  --color-on-primary-fixed: #0d1a39;
+  --color-surface-container-low: #f6f3ed;
+  --color-on-background: #1c1c18;
+  --color-secondary-container: #ff6750;
+  --color-secondary: #b02e1d;
+  --color-on-error: #ffffff;
+  --color-on-tertiary-fixed: #291232;
+  --color-on-secondary-container: #680400;
+  --color-on-surface-variant: #45464e;
+  --color-background: #fcf9f3;
+  --color-on-secondary: #ffffff;
+  --color-inverse-primary: #bac5ee;
+  --color-tertiary-container: #3a2243;
+  --color-inverse-on-surface: #f3f0ea;
+  --color-surface: #fcf9f3;
+  --color-primary-fixed: #dae2ff;
+  --color-outline-variant: #c6c6cf;
+  --color-surface-bright: #fcf9f3;
+  --color-on-tertiary-fixed-variant: #573d60;
+  --color-on-secondary-fixed: #400200;
+  --color-on-surface: #1c1c18;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-primary-fixed-variant: #3a4667;
+  --color-on-primary: #ffffff;
+  --color-on-error-container: #93000a;
+  --color-surface-container-high: #ebe8e2;
+  --color-on-primary-container: #8691b7;
+  --color-inverse-surface: #31312d;
+  --color-on-secondary-fixed-variant: #8e1407;
+  --color-surface-tint: #525d80;
+  --color-tertiary: #240d2d;
+  --color-secondary-fixed: #ffdad4;
+  --color-surface-container-highest: #e5e2dc;
+  --color-surface-variant: #e5e2dc;
+  --color-primary-container: #1e2a4a;
+  --color-surface-container: #f0eee8;
+  --color-on-tertiary-container: #a788b0;
+  --color-primary: #081534;
+  --color-primary-fixed-dim: #bac5ee;
+
+  --spacing-space-xs: 0.25rem;
+  --spacing-space-sm: 0.5rem;
+  --spacing-space-md: 1rem;
+  --spacing-space-lg: 1.5rem;
+  --spacing-space-xl: 2.25rem;
+  --spacing-margin: 1rem;
+  --spacing-gutter: 1rem;
+  --spacing-margin-desktop: 2rem;
+  --spacing-gutter-desktop: 1.5rem;
+}
+
+@layer base {
+  html,
+  body {
+    width: 100vw;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    overscroll-behavior: none;
+    min-height: max(884px, 100dvh);
+    font-family: "Plus Jakarta Sans", sans-serif;
+  }
+
+  main > :first-child {
+    margin-top: 0 !important;
+  }
+
+  main > :last-child {
+    margin-bottom: 0 !important;
+  }
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.font-label-sm {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+.text-label-sm {
+  font-size: 10px;
+  line-height: 14px;
+  letter-spacing: 0.06em;
+  font-weight: 700;
+}
+
+.font-label-md {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+.text-label-md {
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.04em;
+  font-weight: 600;
+}
+
+.font-label-lg {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+.text-label-lg {
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.02em;
+  font-weight: 600;
+}
+
+.font-body-sm {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+.text-body-sm {
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 400;
+}
+
+.font-body-md {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+.text-body-md {
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 400;
+}
+
+.font-body-lg {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+.text-body-lg {
+  font-size: 16px;
+  line-height: 26px;
+  font-weight: 400;
+}
+
+.font-headline-sm {
+  font-family: "Epilogue", sans-serif;
+}
+.text-headline-sm {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 600;
+}
+
+.font-headline-md {
+  font-family: "Epilogue", sans-serif;
+}
+.text-headline-md {
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+}
+
+.font-headline-lg {
+  font-family: "Epilogue", sans-serif;
+}
+.text-headline-lg {
+  font-size: 30px;
+  line-height: 38px;
+  letter-spacing: -0.01em;
+  font-weight: 700;
+}
+
+.font-display-lg {
+  font-family: "Epilogue", sans-serif;
+}
+.text-display-lg {
+  font-size: 40px;
+  line-height: 48px;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+@keyframes confettiDrop {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100vh) rotate(720deg);
+    opacity: 0;
+  }
+}
